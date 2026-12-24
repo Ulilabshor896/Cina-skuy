@@ -7,7 +7,20 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const PENDING = "Menunggu Pembayaran";
 const PAID = "Lunas";
 const CANCELED = "Dibatalkan";
-const METHODS = ["Transfer Bank (BCA)", "QRIS", "Kartu Kredit"];
+const METHODS = [
+  "Transfer Bank (BCA)",
+  "Transfer Bank (Mandiri)",
+  "Transfer Bank (BNI)",
+  "Transfer Bank (BRI)",
+  "QRIS (BCA mobile)",
+  "QRIS (Livin' by Mandiri)",
+  "QRIS (BRImo)",
+  "QRIS (GoPay)",
+  "QRIS (OVO)",
+  "QRIS (DANA)",
+  "QRIS (ShopeePay)",
+  "Tunai di Hotel",
+];
 const nights = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 const validDate = (s) => typeof s === "string" && DATE_RE.test(s) && !Number.isNaN(Date.parse(s));
 

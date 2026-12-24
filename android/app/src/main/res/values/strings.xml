@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NusaStay</string>
+    <string name="title_activity_main">NusaStay</string>
+    <string name="package_name">com.cinaskuy.app</string>
+    <string name="custom_url_scheme">com.cinaskuy.app</string>
+</resources>
